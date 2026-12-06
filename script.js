@@ -116,8 +116,8 @@ const specialPharmacyData = {
     },
     
     vitata500: {
-        name: "ビタタ500",
-        outputNote: "6個〜12個程度（最低保証は1 + スキルLv×0.5個など）の間で変動",
+            name: "ビタタ500",
+        outputNote: "6個〜12個程度（最低保証は1 + スキルLv×0.5個など）まで可能",
         book: "上級ポーション製造マニュアル",
         materials: [
             { name: "空の試験管", quantity: 10 },
