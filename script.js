@@ -122,7 +122,7 @@ const specialPharmacyData = {
         materials: [
             { name: "空の試験管", quantity: 10 },
             { name: "ブドウ", quantity: 10 },
-            { name: "ハチ蜜", quantity: 20 },
+            { name: "ハチ蜜", quantity: 10 },
             { name: "青ハーブ", quantity: 10 }
         ]
     },
