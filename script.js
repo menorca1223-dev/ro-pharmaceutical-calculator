@@ -677,22 +677,6 @@ function updateItemList() {
 
             const item =
                 specialPharmacyData[itemId];
-
-            // ファーマシーでは、スペシャルファーマシー用の製品を表示しない
-    if (category === "pharmacy" && [
-        "濃縮ホワイトポーションZ",
-        "ビタタ500",
-        "濃縮サラマインジュース",
-        "キュアーフリー",
-        "HP増加ポーション(小)",
-        "HP増加ポーション(中)",
-        "HP増加ポーション(大)",
-        "SP増加ポーション(小)",
-        "SP増加ポーション(中)",
-        "SP増加ポーション(大)"
-    ].includes(recipe.name)) {
-        continue;
-}
             
             const option =
                 document.createElement("option");
@@ -834,6 +818,22 @@ function updateItemList() {
         const recipe =
             categoryRecipes[itemId];
 
+// ファーマシーではスペシャルファーマシー用の製品を除外
+    if (category === "pharmacy" && [
+        "濃縮ホワイトポーションZ",
+        "ビタタ500",
+        "濃縮サラマインジュース",
+        "キュアーフリー",
+        "HP増加ポーション(小)",
+        "HP増加ポーション(中)",
+        "HP増加ポーション(大)",
+        "SP増加ポーション(小)",
+        "SP増加ポーション(中)",
+        "SP増加ポーション(大)"
+     ].includes(recipe.name)) {
+        continue;
+}
+        
         const option =
             document.createElement("option");
 
