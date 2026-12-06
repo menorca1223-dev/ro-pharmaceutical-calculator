@@ -427,6 +427,234 @@
         }
       ],
       "required_book": "属性ポーション製造の書"
+    },
+    "concentrated_white_potion_z": {
+      "name": "濃縮ホワイトポーションZ",
+      "materials": [
+        {
+          "name": "試験管",
+          "quantity": 10
+        },
+        {
+          "name": "白ポーション",
+          "quantity": 20
+        },
+        {
+          "name": "白ハーブ",
+          "quantity": 10
+        },
+        {
+          "name": "アルコール",
+          "quantity": 1
+        }
+      ],
+      "required_book": "上級ポーション製造マニュアル"
+    },
+    "vitata_500": {
+      "name": "ビタタ500",
+      "materials": [
+        {
+          "name": "試験管",
+          "quantity": 10
+        },
+        {
+          "name": "ブドウ",
+          "quantity": 10
+        },
+        {
+          "name": "ハチ蜜",
+          "quantity": 10
+        },
+        {
+          "name": "青ハーブ",
+          "quantity": 10
+        }
+      ],
+      "required_book": "上級ポーション製造マニュアル"
+    },
+    "concentrated_salamine_juice": {
+      "name": "濃縮サラマインジュース",
+      "materials": [
+        {
+          "name": "試験管",
+          "quantity": 10
+        },
+        {
+          "name": "ハイスピードポーション",
+          "quantity": 5
+        },
+        {
+          "name": "スピードポーション",
+          "quantity": 5
+        },
+        {
+          "name": "辛口ソース",
+          "quantity": 5
+        }
+      ],
+      "required_book": "上級ポーション製造マニュアル"
+    },
+    "cure_free": {
+      "name": "キュアーフリー",
+      "materials": [
+        {
+          "name": "空の試験管",
+          "quantity": 10
+        },
+        {
+          "name": "万能薬",
+          "quantity": 5
+        },
+        {
+          "name": "緑ハーブ",
+          "quantity": 20
+        },
+        {
+          "name": "マステラの実",
+          "quantity": 1
+        },
+        {
+          "name": "イグドラシルの葉",
+          "quantity": 1
+        }
+      ],
+      "required_book": "上級ポーション製造マニュアル"
+    },
+    "hp_increase_potion_small": {
+      "name": "HP増加ポーション(小)",
+      "materials": [
+        {
+          "name": "空き瓶",
+          "quantity": 10
+        },
+        {
+          "name": "化け物の餌",
+          "quantity": 5
+        },
+        {
+          "name": "白ハーブ",
+          "quantity": 10
+        },
+        {
+          "name": "辛口ソース",
+          "quantity": 1
+        }
+      ],
+      "required_book": "スタミナ増進研究書"
+    },
+    "hp_increase_potion_medium": {
+      "name": "HP増加ポーション(中)",
+      "materials": [
+        {
+          "name": "空き瓶",
+          "quantity": 10
+        },
+        {
+          "name": "白ハーブ",
+          "quantity": 10
+        },
+        {
+          "name": "黄ハーブ",
+          "quantity": 10
+        },
+        {
+          "name": "辛口ソース",
+          "quantity": 1
+        }
+      ],
+      "required_book": "スタミナ増進研究書"
+    },
+    "hp_increase_potion_large": {
+      "name": "HP増加ポーション(大)",
+      "materials": [
+        {
+          "name": "空き瓶",
+          "quantity": 10
+        },
+        {
+          "name": "白ハーブ",
+          "quantity": 15
+        },
+        {
+          "name": "マステラの実",
+          "quantity": 3
+        },
+        {
+          "name": "聖水",
+          "quantity": 1
+        },
+        {
+          "name": "辛口ソース",
+          "quantity": 1
+        }
+      ],
+      "required_book": "スタミナ増進研究書"
+    },
+    "sp_increase_potion_small": {
+      "name": "SP増加ポーション(小)",
+      "materials": [
+        {
+          "name": "空き瓶",
+          "quantity": 10
+        },
+        {
+          "name": "レモン",
+          "quantity": 10
+        },
+        {
+          "name": "ブドウ",
+          "quantity": 10
+        },
+        {
+          "name": "甘口ソース",
+          "quantity": 1
+        }
+      ],
+      "required_book": "活力ドリンク製造法"
+    },
+    "sp_increase_potion_medium": {
+      "name": "SP増加ポーション(中)",
+      "materials": [
+        {
+          "name": "空き瓶",
+          "quantity": 10
+        },
+        {
+          "name": "蜂蜜",
+          "quantity": 10
+        },
+        {
+          "name": "青ハーブ",
+          "quantity": 10
+        },
+        {
+          "name": "甘口ソース",
+          "quantity": 1
+        }
+      ],
+      "required_book": "活力ドリンク製造法"
+    },
+    "sp_increase_potion_large": {
+      "name": "SP増加ポーション(大)",
+      "materials": [
+        {
+          "name": "空き瓶",
+          "quantity": 10
+        },
+        {
+          "name": "ローヤルゼリー",
+          "quantity": 10
+        },
+        {
+          "name": "青ハーブ",
+          "quantity": 15
+        },
+        {
+          "name": "甘口ソース",
+          "quantity": 1
+        }
+      ],
+      "required_book": "活力ドリンク製造法"
     }
   },
   "twilight_pharmacy": {
