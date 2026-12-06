@@ -110,9 +110,9 @@ const specialPharmacyData = {
         book: "上級ポーション製造マニュアル",
         materials: [
             { name: "空の試験管", quantity: 10 },
-            { name: "アルコール", quantity: 1 },
-            { name: "白ポーション", quantity: 20 },
-            { name: "白ハーブ", quantity: 10 }
+            { name: "ブドウ, quantity: 1 },
+            { name: "ハチ蜜", quantity: 20 },
+            { name: "青ハーブ", quantity: 10 }
         ]
     },
 
@@ -186,7 +186,6 @@ const specialPharmacyData = {
             { name: "空きビン", quantity: 10 },
             { name: "甘口ソース", quantity: 1 },
             { name: "レモン", quantity: 10 },
-            { name: "白ハーブ", quantity: 15 },
             { name: "ブドウ", quantity: 10 }
         ]
     },
