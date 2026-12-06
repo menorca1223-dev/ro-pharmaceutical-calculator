@@ -103,7 +103,18 @@ const specialPharmacyData = {
             { name: "ガンパウダー", quantity: 2 }
         ]
     },
-
+    concentrated_white_potion_z: {
+            name: "濃縮ホワイトポーションZ",
+        outputNote: "スキルレベルやステータスで出来る個数は違います。",
+        book: "上級ポーション製造マニュアル",
+        materials: [
+            { name: "試験管", quantity: 10 },
+            { name: "白ポーション", quantity: 20 },
+            { name: "白ハーブ", quantity: 10 },
+            { name: "アルコール", quantity: 1 }
+        ]
+    },
+    
     vitata500: {
         name: "ビタタ500",
         outputNote: "6個〜12個程度（最低保証は1 + スキルLv×0.5個など）の間で変動",
