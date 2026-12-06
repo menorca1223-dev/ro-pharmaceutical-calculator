@@ -614,6 +614,14 @@ function updateQuantityControl() {
         return;
     }
 
+    const specialPharmacyNote =
+        document.getElementById("specialPharmacyNote");
+
+    if (specialPharmacyNote) {
+        specialPharmacyNote.style.display =
+            category.value === "special_pharmacy" ? "block" : "none";
+}
+    
     if (
         category.value === "twilight_pharmacy" ||
         category.value === "change_material" ||
